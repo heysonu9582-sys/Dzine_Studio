@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<nav>
+
+
+<ul>
+
+    <li><a href="Practice.html">Back</a></li>
+   
+</ul>
+
+<style> 
+nav
+    {
+background:rgb(70, 69, 69);
+padding:1px;
+margin-bottom:15px;
+width:5%;
+font-size:15px; 
+        
+    }
+
+nav ul
+{
+list-style-type:none;
+margin:0;
+padding:0;
+display:flex;
+justify-content:space-around;
+}
+nav ul li
+{
+display:inline;
+}
+nav ul li a
+{
+
+ color:white;
+ text-decoration:none;
+ padding:1px;
+ display:block;
+}
+
+nav ul li a:hover{
+
+background-color: rgb(0, 0, 0);    
+border-radius:5px;
+}
+
+</style>
+</nav>
+
+<style>
+
+@keyframes ani1
+
+{
+10%{left:400px;top:0px;}
+20%{left:400px;top:0px;}
+30%{top:200px;}
+40%{font-size:70px;width:200px;}
+50%{top:200px;left:400px;}
+60%{top:200px;left:0px;color:rgb(42, 0, 210);}
+70%{top:400px;top:0px;color:blueviolet;}
+80%{top:0px;left:0px;border-radius:50px;}
+90%{top:0px;top:0px;border-radius:100px;}
+100%{top:0px;left:0px;}
+
+}
+
+
+@keyframes ani2
+{
+    from{left:0px}
+    to{left:1375px;}
+}   
+
+#logo
+{
+
+background:palegoldenrod;
+color:rgb(99, 67, 3);
+font-size:50px;
+padding:20px;
+font-family:Arial, Helvetica, sans-serif;
+//display:inline-block; 
+width:300px;
+box-shadow:10px 10px 10px gray; 
+poition:absolute;
+left:-500px;
+top:0px;
+animation:ani1 5s alternate infinite;
+animation-fill-mode:forwards;   
+}
+
+#text
+{
+position:absolute;
+top:200px;
+color:red;
+font-size:60px;
+font-family:Arial, Helvetica, sans-serif;
+text-shadow:5px 5px 5px gray;
+animation:ani2 5s alternate infinite;
+}
+
+</style>
+<body>
+    <body bgcolor="aqua">
+    <div id="logo">
+        Dzine_Studio
+
+    </div>
+    <div id="text">About</div>
+
+</body>
+</html>
